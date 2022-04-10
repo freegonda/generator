@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
 use mpl_token_metadata::state::Metadata;
 
-declare_id!("Fr66EvvzsspaWwC2TiuSPg6RDwjypvDgshSucFjtnYEK");
+declare_id!("genSsTXZaAGH1kRUe74TXzwuernqZhJksHvpXiAxBQT");
 
 #[program]
 pub mod cardinal_generator {
