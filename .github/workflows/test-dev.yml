@@ -51,7 +51,7 @@ jobs:
       - run: solana airdrop 2 twLqUrEvBPdtWFusa4MSWqkyE7TyhJTv3xBXiLYUNcX --url https://api.devnet.solana.com
       - run: anchor test --skip-local-validator --skip-build --skip-deploy --provider.cluster devnet
 
-      - uses: dorny/test-reporter@v1
+      - uses: dorny/test-reporter@v2
         if: always()
         with:
           artifact: test-results
